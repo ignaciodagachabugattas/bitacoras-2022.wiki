@@ -1,4 +1,6 @@
 Welcome to the bitacoras-2022 wiki!
+
+
 bitácora 1
 
 En la segunda reunión se dio el inicio formal a las actividades. 
