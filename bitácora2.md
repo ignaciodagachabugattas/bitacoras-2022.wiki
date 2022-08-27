@@ -10,6 +10,7 @@ Luego,  da comienzo la primera actividad que involucra aplicar transformaciones 
 
 adjunto el código que utilizamos para cambiar los rangos
 
+***
 import rospy 
 from std_msgs.msg import String, Int32
 from geometry_msgs.msg import Twist
