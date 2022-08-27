@@ -12,9 +12,13 @@ adjunto el código que utilizamos para cambiar los rangos
 
 ***
 import rospy 
+
 from std_msgs.msg import String, Int32
+
 from geometry_msgs.msg import Twist
+
 from sensor_msgs.msg import Joy
+
 import math
 
 def callback(msg):
