@@ -22,3 +22,5 @@ desafío que logramos en un 90% a mi entender pues realizamos todo lo pedido sie
 
 adjunto el código realizado 
 PD, si no está el código es por un simple razón, mi compañero de equipo no lo manda aún, apenas lo haga edito la bitácora
+
+[código](https://github.com/maxfloresv/duckietown/blob/main/src/test.py)
