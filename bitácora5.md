@@ -8,6 +8,6 @@ Si bien se presentó un desafío nuevo esta semana, como equipo decidimos termin
 
 Personalmente cada vez me encuentro más cómodo con la interfaz utilizada y cada vez entiendo más lo que hacemos, aun que la mayoría de las veces necesitamos ayuda de lxs auxs, sobre lxs que tengo solo palabras de felicitaciones por su concimiento y capacidad de ayudarnos.
 
-Adjunto el código completo y final de la actividad de la semana pasada, (la de antes del 18)
+Adjunto el código completo y final de la actividad de la semana pasada, (la de antes del 18).
 
 https://github.com/maxfloresv/duckietown/blob/main/src/clase5.py
