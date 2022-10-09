@@ -1,4 +1,4 @@
-No pude asistir a esta clase pues me encontraba en cuarentena pues estaba con COVID, no obstante mis compañeros lograron refinar el filtro que identifica los patitos.
+No pude asistir a esta clase pues me encontraba en cuarentena pues estaba con COVID, no obstante, según mis compañeros, lograron refinar el filtro que identifica los patitos.
 
 Adjunto el link de nuestro código y una foto de mis compañeros.
 
