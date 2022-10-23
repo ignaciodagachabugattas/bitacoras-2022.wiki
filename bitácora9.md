@@ -1,0 +1,1 @@
+Esta semana fue la clase sobre impresión 3d, (no tenía asistencia obligatoria)
